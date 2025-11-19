@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/ShopXpress/static/css/main.88dc979d.css",
+    "main.js": "/ShopXpress/static/js/main.21af8e66.js",
+    "static/js/453.0162230a.chunk.js": "/ShopXpress/static/js/453.0162230a.chunk.js",
+    "static/media/Shoes2.jpg": "/ShopXpress/static/media/Shoes2.e62864dee781f2461518.jpg",
+    "static/media/Tshirt2.jpg": "/ShopXpress/static/media/Tshirt2.b20e7ff0cedf82461de3.jpg",
+    "static/media/Electronics2.jpg": "/ShopXpress/static/media/Electronics2.91fcc7e5dc9fcae8a9ae.jpg",
+    "static/media/Shoes1.jpg": "/ShopXpress/static/media/Shoes1.4f70cbd1259841aafef3.jpg",
+    "static/media/Electronics1.jpg": "/ShopXpress/static/media/Electronics1.af381b1bcafb3503a5bf.jpg",
+    "static/media/Tshirt1.jpg": "/ShopXpress/static/media/Tshirt1.0cee67d3b2d373108b94.jpg",
+    "static/media/Accessories1.jpg": "/ShopXpress/static/media/Accessories1.5dec593e2286680d2f33.jpg",
+    "static/media/Accessories2.jpg": "/ShopXpress/static/media/Accessories2.40d98a7ef97664d14900.jpg",
+    "static/media/Accessories3.jpg": "/ShopXpress/static/media/Accessories3.40d98a7ef97664d14900.jpg",
+    "index.html": "/ShopXpress/index.html",
+    "main.88dc979d.css.map": "/ShopXpress/static/css/main.88dc979d.css.map",
+    "main.21af8e66.js.map": "/ShopXpress/static/js/main.21af8e66.js.map",
+    "453.0162230a.chunk.js.map": "/ShopXpress/static/js/453.0162230a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88dc979d.css",
+    "static/js/main.21af8e66.js"
+  ]
+}
